@@ -15,8 +15,7 @@ Finsweet Cookie Consent (opt-in). Google Analytics (G-HJSDCNCBNH) start pas na t
 Google Tag Manager (GTM-W7NQQK4) laadt zoals voorheen; tags in GTM moeten zelf op de toestemming wachten (Finsweet-events).
 
 ## Formulieren
-Contact- en offerteformulier versturen via FormSubmit naar info@beeldatelier.com (zie `assets/js/forms.js`).
-De eerste inzending stuurt een activatiemail naar dat adres: één keer bevestigen.
+Contact- en offerteformulier versturen via Web3Forms (zie `assets/js/forms.js`, ACCESS_KEY).
 
 ## Lokaal bekijken
 `npx serve .` en open http://localhost:3000
