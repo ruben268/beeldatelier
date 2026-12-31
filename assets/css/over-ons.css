@@ -1,0 +1,106 @@
+/* Over ons: compacte strook "Wie we zijn" */
+.wie {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+}
+.section.wie-section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.wie-title {
+  margin: 0;
+  color: var(--neutral-800);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 54px;
+}
+.wie-persoon {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  column-gap: 28px;
+  align-items: start;
+}
+.wie-foto {
+  grid-row: 1 / span 3;
+  width: 112px;
+  height: 148px;
+  object-fit: cover;
+}
+.wie-naam {
+  margin: 0;
+  color: var(--neutral-800);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 31px;
+}
+.wie-tekst {
+  margin: 8px 0 0;
+}
+.wie-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 28px;
+  margin-top: 12px;
+}
+.wie-links a {
+  color: var(--neutral-800);
+}
+.wie-links a:first-child {
+  font-weight: 700;
+}
+
+@media screen and (max-width: 1199px) {
+  .wie {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 32px 48px;
+  }
+  .wie-title {
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .section.wie-section {
+    padding-top: 40px;
+    padding-bottom: 56px;
+  }
+  .wie {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .wie-title {
+    margin-bottom: -8px;
+    font-size: 35px;
+    line-height: 46px;
+  }
+  .wie-persoon {
+    grid-template-columns: 88px minmax(0, 1fr);
+    column-gap: 18px;
+  }
+  .wie-foto {
+    grid-row: 1 / span 2;
+    width: 88px;
+    height: 117px;
+  }
+  .wie-naam {
+    align-self: end;
+    font-size: 23px;
+  }
+  .wie-persoon .wie-links {
+    flex-direction: column;
+    margin-top: 6px;
+  }
+  .wie-persoon .wie-tekst {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-top: 16px;
+  }
+}
+
+@media screen and (max-width: 359px) {
+  .wie-persoon .wie-links {
+    font-size: 16px;
+  }
+}
